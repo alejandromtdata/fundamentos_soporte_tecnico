@@ -169,3 +169,7 @@ La finalidad es identificar la causa del problema y no aplicar soluciones sin co
 
 **Concepto fundamental:** el sistema operativo administra los recursos del ordenador y permite que el hardware, las aplicaciones y los usuarios interactúen correctamente.
 
+
+
+
+
